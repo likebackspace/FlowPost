@@ -35,7 +35,7 @@ yarn-error.log*
 .env*
 !.env
 !.env.example
-
+.env
 # local sqlite database & generated images
 dev.db
 dev.db-journal
